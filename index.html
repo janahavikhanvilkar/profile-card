@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janahavi Khanvilkar — Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-orb orb-4"></div>
+    <div class="bg-spotlight" id="bgSpotlight"></div>
+    <div class="bg-noise"></div>
+  </div>
+ 
+  <div class="theme-buttons" role="group" aria-label="Theme switcher">
+    <button type="button" class="btn-theme light-btn" id="lightBtn" onclick="setLight()" aria-pressed="false">
+      <span class="theme-emoji" aria-hidden="true">☀️</span>
+      <span>Light</span>
+    </button>
+    <button type="button" class="btn-theme dark-btn active" id="darkBtn" onclick="setDark()" aria-pressed="true">
+      <span class="theme-emoji" aria-hidden="true">🌙</span>
+      <span>Dark</span>
+    </button>
+    </div>
+  
+  <main class="card-perspective">
+    <article class="card" id="profileCard">
+      <div class="card-glow" id="cardGlow" aria-hidden="true"></div>
+      <div class="card-content">
+      
+        <div class="avatar-wrapper">
+          <button type="button" class="avatar-ring" id="avatarTrigger" aria-label="Trigger cat mood easter egg" title="Click me!">
+            <img src="dark.jpg" alt="Dark Profile Avatar" class="avatar dark-img">
+            <img src="light.jpg" alt="Light Profile Avatar" class="avatar light-img">
+          </button>
+          <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+        </div>
+        
+        <div class="status-row">
+          <span class="status-pill" id="statusPill" title="Open for collaborations & internships">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for projects</span>
+          </span>
+          <span class="time-pill" id="localTime" title="Local time (IST)">--:--</span>
+        </div>
+      
+        <h1 class="name">Janahavi Khanvilkar</h1>
+        <p class="role-line" aria-live="polite">
+          <span id="typedRole">Frontend Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+       
+        <p class="bio">
+          Passionate about crafting seamless user experiences and building interactive web applications. Always eager to learn and explore new technologies.
+        </p>
+        
+        <ul class="skills-list" aria-label="Core technologies">
+          <li class="skill-chip">React</li>
+          <li class="skill-chip">JavaScript</li>
+          <li class="skill-chip">Node.js</li>
+          <li class="skill-chip">MongoDB</li>
+          <li class="skill-chip">UI Motion</li>
+        </ul>
+       
+        <div class="action-row">
+          <a href="mailto:janahavi.khanvilkar@example.com" class="btn-contact">
+            <img src="email.svg" alt="" class="contact-icon" aria-hidden="true">
+            <span>Get in touch</span>
+          </a>
+          <button type="button" class="btn-copy" id="copyEmailBtn" data-email="janahavi.khanvilkar@example.com" aria-label="Copy email address" title="Copy email address">
+            <svg class="copy-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            <svg class="check-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+     
+      <footer class="card-footer">
+        <div class="social-links">
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon" data-label="TikTok" aria-label="TikTok">
+            <img src="tiktok.svg" alt="TikTok">
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" data-label="Instagram" aria-label="Instagram">
+            <img src="instagram.svg" alt="Instagram">
+          </a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" data-label="Twitter / X" aria-label="Twitter">
+            <img src="twitter.svg" alt="Twitter">
+          </a>
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="social-icon" data-label="Website" aria-label="Website">
+            <img src="website.svg" alt="Website">
+          </a>
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
