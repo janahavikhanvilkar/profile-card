@@ -2,7 +2,7 @@
 
 An interactive, responsive profile card with a Light/Dark theme switch, built using HTML, CSS, and JavaScript.
 
-🔗 **Live demo:** [janahavikhanvilkar.github.io/profile-card]( https://janahavikhanvilkar.github.io/profile-car/)
+🔗 **Live demo:** ( https://janahavikhanvilkar.github.io/profile-car/)
 
 ## Overview
 
